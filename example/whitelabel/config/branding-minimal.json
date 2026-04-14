@@ -1,0 +1,40 @@
+{
+  "app_name": "SimpleTalk",
+  "app_package": "com.simple.talk",
+  "app_version": "1.0.0",
+  "company_name": "Simple Communications",
+  "support_url": "https://simpletalk.app/help",
+  "privacy_url": "https://simpletalk.app/privacy",
+  "terms_url": "https://simpletalk.app/terms",
+  "website": "https://simpletalk.app",
+  "support_email": "hello@simpletalk.app",
+  "copyright_text": "Copyright © 2026 Simple Communications",
+
+  "primary_color": "#10B981",
+  "accent_color": "#8B5CF6",
+  "background_color": "#FFFFFF",
+  "text_color": "#1F2937",
+
+  "app_icon": "assets/icons/simple_icon.png",
+  "notification_icon": "assets/icons/simple_notification.png",
+  "splash_screen": "assets/images/simple_splash.png",
+  "logo": "assets/images/simple_logo.png",
+  "logo_dark": "assets/images/simple_logo_dark.png",
+
+  "enable_calls": true,
+  "enable_secret_chats": false,
+  "enable_channels": false,
+  "enable_groups": true,
+  "enable_bots": false,
+  "enable_stickers": true,
+  "enable_gif_search": true,
+  "enable_location_sharing": false,
+  "enable_contacts_sync": true,
+  "enable_notifications": true,
+  "enable_background_updates": false,
+  "show_phone_number": true,
+
+  "api_id": 0,
+  "api_hash": "",
+  "use_test_dc": false
+}

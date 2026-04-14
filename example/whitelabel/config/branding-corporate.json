@@ -1,0 +1,40 @@
+{
+  "app_name": "CorpChat",
+  "app_package": "com.corporation.chat",
+  "app_version": "2.1.0",
+  "company_name": "Corporate Solutions Ltd.",
+  "support_url": "https://corpchat.enterprise/support",
+  "privacy_url": "https://corpchat.enterprise/privacy",
+  "terms_url": "https://corpchat.enterprise/terms",
+  "website": "https://corpchat.enterprise",
+  "support_email": "support@corpchat.enterprise",
+  "copyright_text": "Copyright © 2026 Corporate Solutions Ltd.",
+
+  "primary_color": "#1E3A8A",
+  "accent_color": "#F59E0B",
+  "background_color": "#F9FAFB",
+  "text_color": "#111827",
+
+  "app_icon": "assets/icons/corporate_icon.png",
+  "notification_icon": "assets/icons/corporate_notification.png",
+  "splash_screen": "assets/images/corporate_splash.png",
+  "logo": "assets/images/corporate_logo.png",
+  "logo_dark": "assets/images/corporate_logo_dark.png",
+
+  "enable_calls": true,
+  "enable_secret_chats": true,
+  "enable_channels": true,
+  "enable_groups": true,
+  "enable_bots": false,
+  "enable_stickers": false,
+  "enable_gif_search": false,
+  "enable_location_sharing": true,
+  "enable_contacts_sync": true,
+  "enable_notifications": true,
+  "enable_background_updates": true,
+  "show_phone_number": false,
+
+  "api_id": 0,
+  "api_hash": "",
+  "use_test_dc": false
+}
